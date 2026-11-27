@@ -1,7 +1,3 @@
-## The source code has been made available.
-
----
-
 ## Experimental Environment
 
 - **CPU Frequency**: 2.11 GHz
@@ -51,5 +47,3 @@
 ### Oxford 102 Flowers Dataset
 
 - λ1 = 0.03, λ2 = 0.001, μ = 0.7, k = 2, k' = 2
-
----
